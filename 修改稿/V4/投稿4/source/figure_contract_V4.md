@@ -12,7 +12,7 @@ Panel map:
 
 - A: protocol-incompatibility stress-test design; controlled vs diagnostic/sensitivity studies.
 - B: direct metric-interpretation matrix; no common numerical axis.
-- C: donor-level state association; 10 samples, not individual cells.
+- C: sample-level state association; 10 samples, not individual cells.
 - D: square controlled AM embeddings for Harmony and scVI; UMAP is visualization only.
 - E: controlled AM cluster-by-study composition, directly beside D; ≥75% single-study clusters marked.
 - F: Cramér’s V across the same Leiden resolution range for Harmony and scVI.
@@ -20,10 +20,10 @@ Panel map:
 Evidence hierarchy:
 
 - Hero evidence: controlled AM cluster-by-study association and its cross-method persistence (D–F).
-- Validation evidence: donor-level η²/DE and global metric diagnostics (B–C).
+- Validation evidence: sample-level η²/DE and global metric diagnostics (B–C).
 - Controls/robustness: five-study stress test and resolution sensitivity (A, F).
 
-Statistics needed: metric values and preferred directions; n=1,346 controlled AM cells from 10 samples; chi-squared/Cramér’s V; resolutions 0.3–1.0; donor-level η² and Kruskal–Wallis P; DE threshold and tested genes in the manuscript.
+Statistics needed: metric values and preferred directions; n=1,346 controlled AM cells from 10 samples; chi-squared/Cramér’s V; resolutions 0.3–1.0; sample-level η² and Kruskal–Wallis P; DE threshold and tested genes in the manuscript.
 
 Source data needed: `analysis/global_integration_metrics_v4.csv`, `analysis/scvi_within_celltype_summary.csv`, `analysis/scvi_within_celltype_cluster_composition.csv`, `analysis/scvi_within_celltype_resolution_sensitivity.csv`.
 

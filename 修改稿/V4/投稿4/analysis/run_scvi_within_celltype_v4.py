@@ -87,8 +87,10 @@ def load_controlled_hvg() -> tuple[ad.AnnData, ad.AnnData, dict]:
     if "highly_variable" not in base.var.columns:
         raise KeyError("The source H5AD has no pre-existing highly_variable flag")
     hvg_mask = base.var["highly_variable"].to_numpy(dtype=bool)
-    if int(hvg_mask.sum()) < 500:
-        raise ValueError(f"Unexpectedly few source HVGs: {int(hvg_mask.sum())}")
+    if int(hvg_mask.sum()) != 2_000:
+        raise ValueError(
+            f"Expected the archived 2,000-gene HVG set, found {int(hvg_mask.sum())}"
+        )
 
     ctrl = base[controlled_mask, hvg_mask].to_memory()
     ctrl.obs["dataset_id"] = ctrl.obs["dataset_id"].astype(str)

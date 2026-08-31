@@ -1,0 +1,17 @@
+{
+  "source_h5ad": "F:\\1a-sc\u5165\u9662\u7387\u504f\u501a\\results\\processed_data\\adata_annotated.h5ad",
+  "source_n_cells": 120287,
+  "output_manifest": "F:\\1a-sc\u5165\u9662\u7387\u504f\u501a\\\u4fee\u6539\u7a3f\\V4\\\u6295\u7a3f4\\analysis\\global_metric_cell_manifest_v4.csv",
+  "output_sha256": "3E8C01F76CE570ECAC7283B5559A8065D7758C0FD2A5FC258AA21635CA86C9D1",
+  "n_cells": 30000,
+  "seed": 42,
+  "stratify_by": "dataset_id",
+  "minimum_cells_per_dataset": 200,
+  "dataset_counts": {
+    "GSE159354": 3315,
+    "GSE132771": 8575,
+    "GSE173896": 6250,
+    "GSE227691": 3846,
+    "GSE171524": 8014
+  }
+}

@@ -40,7 +40,7 @@ def draw_metric_matrix(ax: plt.Axes, metrics: pd.DataFrame) -> None:
     for x, label in headers:
         ax.text(x, 5.48, label, ha="left", va="center", fontsize=4.8, fontweight="bold", color=COLORS["muted"])
     rows = [
-        ("Batch ASW", "study separation", "lower", "improves", "good"),
+        ("Batch ASW", "study separation", "closer to 0", "improves", "good"),
         ("iLISI", "study-label diversity", "higher", "improves", "good"),
         ("Cell-type ASW", "cell-type separation", "higher", "minimal", "neutral"),
         ("cLISI", "cell-type mixing", "lower", "worsens", "bad"),
@@ -197,7 +197,7 @@ def main() -> None:
     ax_c.set_ylabel("Study association (η²)", fontsize=6.1)
     ax_c.set_ylim(0, 1.08)
     ax_c.tick_params(labelsize=5.0)
-    panel_title(ax_c, "C", "Donor-level state")
+    panel_title(ax_c, "C", "Sample-level state")
     ax_c.text(0.98, 0.96, "10 samples", transform=ax_c.transAxes, ha="right", va="top", fontsize=5.4, color=COLORS["muted"])
     for i, value in enumerate(donor["eta2"]):
         ax_c.text(i, value + 0.025, f"{value:.2f}", ha="center", va="bottom", fontsize=5.2)
