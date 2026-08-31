@@ -1,0 +1,6 @@
+dataset,disease_context,normal_samples,cells_post_qc,in_controlled_primary,reason_excluded
+GSE159354,scleroderma/idiopathic pulmonary fibrosis,5,13289,False,FACS-enriched fractions (EPCAM+/CD31+/CD45+/triple-neg)
+GSE132771,scleroderma/idiopathic pulmonary fibrosis,6,34383,False,lineage-negative / collagen-cell enrichment
+GSE173896,chronic obstructive pulmonary disease,6,25061,True,
+GSE227691,chronic obstructive pulmonary disease,4,15421,True,
+GSE171524,COVID,7,32133,False,frozen rapid autopsy snRNA-seq

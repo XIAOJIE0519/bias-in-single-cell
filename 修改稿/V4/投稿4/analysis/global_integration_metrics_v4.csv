@@ -1,0 +1,4 @@
+method,batch_ASW,iLISI,celltype_ASW,cLISI,graph_connectivity,n_cells,n_dims,n_studies,source
+unintegrated,0.1250536143779754,1.079270293662108,0.0497523546218872,1.0799422,0.9754803,30000,50,5,R1 Supplementary Materials.xlsx Table S4 integration
+Harmony,0.0585468413553365,1.390279177494774,0.0517501643326517,1.2101701,0.9798216,30000,50,5,R1 Supplementary Materials.xlsx Table S4 integration
+scVI,-0.0186835527420043,1.257085834489182,0.104000523686409,1.166016,0.982221,30000,10,5,R1 Supplementary Materials.xlsx Table S4 integration

@@ -1,0 +1,5 @@
+cluster,study,fraction,source
+0,GSE159354,0.9302325581395349,V3 within_celltype_cluster_composition.csv
+3,GSE159354,0.9394387001477105,V3 within_celltype_cluster_composition.csv
+8,GSE171524,0.9229480737018425,V3 within_celltype_cluster_composition.csv
+9,GSE171524,0.8435251798561151,V3 within_celltype_cluster_composition.csv
