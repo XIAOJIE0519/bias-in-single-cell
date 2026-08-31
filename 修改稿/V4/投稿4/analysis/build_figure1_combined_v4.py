@@ -36,7 +36,7 @@ def draw_metric_matrix(ax: plt.Axes, metrics: pd.DataFrame) -> None:
     ax.set_xlim(0, 1)
     ax.set_ylim(-0.2, 5.95)
     panel_title(ax, "B", "Global diagnostics: what changed?")
-    headers = [(0.02, "metric"), (0.31, "measures"), (0.53, "desirable"), (0.65, "before to after"), (0.88, "call")]
+    headers = [(0.02, "metric"), (0.31, "measures"), (0.52, "desirable"), (0.67, "before to after"), (0.89, "call")]
     for x, label in headers:
         ax.text(x, 5.48, label, ha="left", va="center", fontsize=4.8, fontweight="bold", color=COLORS["muted"])
     rows = [
@@ -55,9 +55,9 @@ def draw_metric_matrix(ax: plt.Axes, metrics: pd.DataFrame) -> None:
         after = float(metric_index.loc["Harmony", {"Batch ASW": "batch_ASW", "iLISI": "iLISI", "Cell-type ASW": "celltype_ASW", "cLISI": "cLISI", "Graph connectivity": "graph_connectivity"}[name]])
         ax.text(0.02, y, name, ha="left", va="center", fontsize=5.9, fontweight="bold")
         ax.text(0.31, y, meaning, ha="left", va="center", fontsize=5.2)
-        ax.text(0.53, y, direction, ha="left", va="center", fontsize=5.2, color=COLORS["muted"])
-        ax.text(0.65, y, f"{before:.3f} to {after:.3f}", ha="left", va="center", fontsize=4.9, family="DejaVu Sans Mono")
-        ax.text(0.88, y, status, ha="left", va="center", fontsize=5.2, fontweight="bold", color=COLORS[status_key])
+        ax.text(0.52, y, direction, ha="left", va="center", fontsize=5.2, color=COLORS["muted"])
+        ax.text(0.67, y, f"{before:.3f} to {after:.3f}", ha="left", va="center", fontsize=4.9, family="DejaVu Sans Mono")
+        ax.text(0.89, y, status, ha="left", va="center", fontsize=5.2, fontweight="bold", color=COLORS[status_key])
     ax.text(0.02, 0.40, "Global diagnostics do not test exchangeability within a cell type.", fontsize=5.2, color=COLORS["muted"], ha="left")
     ax.text(0.02, 0.12, "Higher cLISI indicates more cell-type mixing under the stated convention.", fontsize=5.2, color=COLORS["bad"], ha="left")
 
