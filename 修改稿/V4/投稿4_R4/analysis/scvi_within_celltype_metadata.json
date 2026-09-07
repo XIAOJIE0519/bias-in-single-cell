@@ -1,0 +1,64 @@
+{
+  "source_h5ad": "F:\\1a-sc入院率偏倚\\results\\processed_data\\adata_annotated.h5ad",
+  "source_shape": [
+    120287,
+    30929
+  ],
+  "controlled_studies": [
+    "GSE173896",
+    "GSE227691"
+  ],
+  "controlled_n_cells": 40482,
+  "controlled_n_samples": 10,
+  "hvg_source": "adata.var['highly_variable'] from the processed object",
+  "n_hvg": 2000,
+  "celltype_column": "celltype",
+  "study_column": "dataset_id",
+  "sample_column": "sample_id",
+  "training_seconds": 324.2702431678772,
+  "training": {
+    "model": "scvi.model.SCVI",
+    "n_latent": 10,
+    "n_layers": 2,
+    "gene_likelihood": "nb",
+    "layer": "counts",
+    "batch_key": "dataset_id",
+    "max_epochs": 100,
+    "train_size": 0.9,
+    "batch_size": 512,
+    "early_stopping": true,
+    "early_stopping_patience": 20,
+    "accelerator": "cpu",
+    "seed": 0
+  },
+  "primary_celltype": "Alveolar macrophages",
+  "primary_celltype_n_cells": 1346,
+  "primary_celltype_n_samples": 10,
+  "local_graph": {
+    "representations": {
+      "Harmony": "X_pca_harmony",
+      "scVI": "X_scVI"
+    },
+    "n_neighbors": 15,
+    "metric": "euclidean",
+    "leiden_flavor": "igraph",
+    "leiden_n_iterations": 2,
+    "primary_resolution": 0.6,
+    "sensitivity_resolutions": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "umap_for_visualization_only": true
+  },
+  "software": {
+    "python": "3.13.1",
+    "anndata": "0.12.10",
+    "scanpy": "1.12",
+    "scvi-tools": "1.5.0.post1"
+  },
+  "total_seconds": 357.8432970046997
+}

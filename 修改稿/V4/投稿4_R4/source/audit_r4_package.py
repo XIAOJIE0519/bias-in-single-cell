@@ -1,0 +1,72 @@
+from pathlib import Path
+try:
+    from pypdf import PdfReader
+except ModuleNotFoundError:
+    import fitz
+
+    class PdfReader:
+        def __init__(self, path):
+            self._doc = fitz.open(path)
+            self.pages = self._doc
+
+        @staticmethod
+        def _page_text(page):
+            return page.get_text("text")
+
+base = Path(__file__).resolve().parent.parent
+checks = {
+    "Manuscript_R4.pdf": [
+        "Global study mixing does not rule out within-cell-type study-",
+        "if study labels mix better globally after integration",
+        "from 0.125 to 0.059",
+        "V was 0.420",
+        "cLISI increased",
+        "472 genes",
+        "7/10",
+        "8/10",
+        "0.30 threshold",
+    ],
+    "Response_to_Reviewers_R4.pdf": [
+        "JBCB-1487R4",
+        "R4.1",
+        "R4.2",
+        "V was 0.420",
+        "7/10",
+    ],
+    "cover_letter_R4.pdf": [
+        "JBCB-1487R4",
+        "Global study mixing does not rule out within-cell-type study-associated structure in public lung single-cell data",
+        "multi-cell-type",
+    ],
+    "Response_and_Cover_Letter_R4.pdf": [
+        "JBCB-1487R4",
+        "Revision Cover Letter",
+        "Response to Reviewer",
+        "R4.1",
+        "R4.8",
+    ],
+    "figures/Figure1_R4.pdf": [
+        "Study design and scope",
+        "Global diagnostics",
+        "Local study association",
+        "Controlled AM embeddings",
+        "AM resolution sensitivity",
+    ],
+}
+
+for name, needles in checks.items():
+    path = base / name
+    if not path.exists():
+        candidates = list((base / "qa_render").glob(f"**/{Path(name).name}"))
+        if candidates:
+            path = candidates[0]
+    reader = PdfReader(str(path))
+    text = "\n".join((page.extract_text() if hasattr(page, "extract_text") else PdfReader._page_text(page)) or "" for page in reader.pages)
+    normalized = " ".join(text.split())
+    print(f"{name}: pages={len(reader.pages)}, bytes={path.stat().st_size}")
+    for needle in needles:
+        present = needle in text or needle in normalized
+        if needle in {"Supplementary", "R2 analysis package"}:
+            print(f"  forbidden[{needle}]={'FOUND' if present else 'absent'}")
+        else:
+            print(f"  required[{needle[:48]}]={'OK' if present else 'MISSING'}")

@@ -1,0 +1,11 @@
+celltype,n_cells,n_samples,n_studies
+Alveolar macrophages,1346,10,2
+M2 macrophages,1439,10,2
+Natural killer cells,7738,10,2
+"CD4-positive, alpha-beta T cells",9685,10,2
+Classical monocytes,3408,10,2
+Alveolar type II cells,1102,10,2
+Alveolar type I cells,494,10,2
+Ciliated cells,369,9,2
+Fibroblasts,1436,9,2
+Endothelial cells,3416,8,2
