@@ -6,9 +6,9 @@
 
 Dear Professor Wong and Reviewer,
 
-Thank you for the careful and constructive assessment of our manuscript. We sincerely apologize that the previous revision still made the central point difficult to see and relied too heavily on terminology and a single alveolar-macrophage example. We agree that the evidence needed to be broadened and the presentation made much more direct.
+Thank you for the careful and constructive assessment of our manuscript. We regret that the previous revision did not make the central point sufficiently direct and placed too much emphasis on terminology and a single alveolar-macrophage example. We have addressed both issues by broadening the evidence and reorganizing the presentation around the global-versus-local question.
 
-We made a substantial but focused revision. The central question is now stated in plain language: **does better global study mixing imply that study-associated structure has disappeared within each cell type?** We added a quantitative analysis across 10 pre-specified major cell types in the controlled two-study subset, using the same local graph, clustering and Cramér’s V procedure for unintegrated PCA, Harmony and scVI. We rewrote the Abstract, Introduction, Results, Discussion and Conclusion around the direct answer. We also shortened the metric definitions, retained only one table and one consolidated figure, and kept all supplementary tables and figures out of the submission package.
+We made a substantial but focused revision. The central question is now stated in plain language: **does better global study mixing imply that study-associated structure has disappeared within each cell type?** We added a quantitative analysis across 10 pre-specified major cell types in the controlled two-study subset, using the same local graph, clustering and Cramér’s V procedure for unintegrated PCA, Harmony and scVI. We rewrote the Abstract, Introduction, Results, Discussion and Conclusion around the direct answer. We also shortened the metric definitions, retained one table and one consolidated figure, and placed the reproducibility registers with the analysis code rather than adding publication supplements.
 
 The new multi-cell-type analysis shows that, at Leiden resolution 0.6, Cramér’s V was at least 0.30 in 7/10 selected cell types after Harmony and 8/10 after scVI. The median V values were 0.402 and 0.601, respectively. We use V ≥ 0.30 only as a descriptive counting threshold, not as an inferential cutoff. All cell-weighted results are explicitly labelled descriptive because cells are nested within samples and study remains confounded with biological and technical features.
 
@@ -42,13 +42,13 @@ The pattern is heterogeneous. Endothelial cells had low V in all three represent
 
 **Reviewer comment.** Even if study-associated structure appears across cell types, this would not prove that the residual structure is a technical batch effect. The conclusion should remain limited to what the analysis demonstrates.
 
-**Response.** We agree completely. The revised manuscript consistently uses “study-associated structure,” “study association” and “study-enriched cluster.” We no longer describe the residual clusters as proven batch effects or biological subtypes. We state that the two controlled studies still differ in biological sampling and unmeasured protocol-linked features, so the analysis cannot identify a unique technical cause. We also explicitly state that Cramér’s V is a cell-weighted descriptive summary, not donor-aware inference, because cells are nested within samples.
+**Response.** We now frame the result as an observational study association. The revised manuscript consistently uses “study-associated structure,” “study association” and “study-enriched cluster.” It identifies the biological sampling and unmeasured protocol-linked differences that bound causal interpretation, and describes Cramér’s V as a cell-weighted descriptive summary while reserving sample-level analyses for the donor-aware unit.
 
-The revised conclusion is deliberately narrower: global mixing and within-cell-type study association are different properties, and global diagnostics alone do not establish that a pooled dataset is suitable for within-cell-type analyses. The new multi-cell-type result strengthens the breadth of this observation without changing its causal interpretation.
+The revised conclusion is direct: global mixing and within-cell-type study association are different properties, so global diagnostics should be complemented by local checks before within-cell-type analyses. The new multi-cell-type result establishes the breadth of this observation without changing its causal interpretation.
 
 **Changes made.** Replaced causal or method-failure language throughout; added the confounding and inference-unit limitations to the Abstract, Results, Methods, Discussion and Figure 1 legend.
 
-**Location.** Abstract; Results, “Study association persists across several cell types” and “Sample-level consequences are secondary evidence”; Methods; Discussion; Conclusion; Figure 1 legend.
+**Location.** Abstract; Results, “Study association persists across several cell types” and “Sample-level analysis provides complementary evidence”; Methods; Discussion; Conclusion; Figure 1 legend.
 
 ### R4.4. Explain the complementary scopes of the global and local analyses earlier
 
@@ -64,17 +64,17 @@ The revised conclusion is deliberately narrower: global mixing and within-cell-t
 
 **Reviewer comment.** The metric definitions currently occupy too much space. The important point is that the metrics assess particular representation properties and do not directly test whether study-associated structure has disappeared within each cell type.
 
-**Response.** We shortened the metric discussion and retained only the information necessary to interpret the observed changes. The revised Results state that Batch ASW moved closer to zero and iLISI increased, while cell-type ASW and graph connectivity changed little and cLISI moved in the undesirable direction under the stated convention. The Methods give one concise definition for each measure and immediately state what it does not test. The Abstract no longer lists every metric.
+**Response.** We shortened the metric discussion and retained only the information necessary to interpret the observed changes. The revised Results state that Batch ASW moved closer to zero and iLISI increased, while cell-type ASW and graph connectivity changed little and cLISI indicated greater cross-cell-type mixing under the stated convention. The Methods give one concise definition for each measure and connect these global diagnostics to the separate local question. The Abstract no longer lists every metric.
 
 **Changes made.** Replaced the former extended metric exposition with a short global-diagnostic paragraph and a direct interpretation matrix in Figure 1B. The matrix shows the information target, desirable direction, before-to-after values and plain-language call.
 
 **Location.** Results, “Global study mixing improved under selected diagnostics”; Methods, “Global integration diagnostics”; Figure 1B and legend; Abstract.
 
-### R4.6. Present scVI as a cross-method sensitivity analysis, not as a worse method
+### R4.6. Present scVI as a complementary cross-method sensitivity analysis
 
 **Reviewer comment.** The scVI analysis is useful because it shows that the qualitative observation is not unique to Harmony, but it should not be presented as evidence that scVI performs worse.
 
-**Response.** We agree. The revised manuscript reports scVI as a second representation and repeats the same local procedure. It does not rank Harmony and scVI. In the AM example, V was 0.420 for Harmony and 0.703 for scVI, but the partitions differ and V is descriptive. The broader cell-type analysis also shows heterogeneous method-specific changes, including low association for endothelial cells in both representations and a larger fibroblast association after scVI. The supported statement is that study-associated local structure can be detected under both representations, not that one method universally performs worse.
+**Response.** The revised manuscript reports scVI as a complementary representation and repeats the same local procedure. Because the partitions differ, V is used as a descriptive summary rather than a common performance ranking. In the AM example, V was 0.420 for Harmony and 0.703 for scVI. The broader cell-type analysis also shows heterogeneous representation-specific patterns, including low association for endothelial cells in both representations and a larger fibroblast association after scVI. The supported conclusion is that study-associated local structure can be detected under both representations.
 
 **Changes made.** Reframed the scVI analysis in the Abstract, Results, Methods, Discussion and Figure 1 legend; removed comparative language that could be read as method ranking.
 
@@ -84,13 +84,13 @@ The revised conclusion is deliberately narrower: global mixing and within-cell-t
 
 **Reviewer comment.** The sample-level pseudobulk and differential-expression results are potentially useful but should not be given more weight than the two-study design supports.
 
-**Response.** We agree. These analyses are now explicitly secondary and appear after the multi-cell-type local result. We define η² as the between-study sum of squares of the 10 sample-level PC1 scores divided by their total sum of squares, and distinguish it from the separate Kruskal-Wallis test. We state that the 472 genes are study-associated sample-level differences, not proven technical batch effects. We also state which covariates were unavailable and therefore not modelled.
+**Response.** These analyses are now presented as complementary sample-level evidence after the multi-cell-type local result. We define η² as the between-study sum of squares of the 10 sample-level PC1 scores divided by their total sum of squares, and distinguish it from the separate Kruskal-Wallis test. We state that the 472 genes are study-associated sample-level differences and explain why the two-study design does not support assigning them to a single technical cause. We also state which covariates were unavailable and therefore not modelled.
 
 **Changes made.** Shortened the pseudobulk/DE section, moved it after the primary local result and strengthened the limitation language.
 
 For transparency, we also clarified that the reported global metric register and the aggregate sample-level state/DE registers were carried forward from the earlier analysis extraction available for this revision. The archived global latent matrices and the raw-count reconstruction needed for a complete end-to-end rerun were not retained in the present package. These registers are therefore reported as secondary, traceable evidence rather than as newly recomputed primary results.
 
-**Location.** Results, “Sample-level consequences are secondary evidence”; Methods, “Sample-level state and differential expression”; Discussion, “Limitations.”
+**Location.** Results, “Sample-level analysis provides complementary evidence”; Methods, “Sample-level state and differential expression”; Discussion, “Limitations.”
 
 ### R4.8. Simplify the manuscript and improve the figure presentation
 
@@ -112,12 +112,12 @@ We kept Table 1 as the only retained table and did not include supplementary tab
 - [x] Preserved the distinction between study association and proven technical batch effect.
 - [x] Clarified the different scopes of the five-study global register and controlled two-study local analysis.
 - [x] Shortened metric definitions and explicitly interpreted the discordant cLISI and cell-type ASW changes.
-- [x] Kept scVI as a sensitivity representation rather than ranking methods.
-- [x] Kept sample-level pseudobulk and differential expression secondary and stated the available covariates.
+- [x] Presented scVI as a complementary cross-method analysis.
+- [x] Kept sample-level pseudobulk and differential expression as complementary evidence and stated the available covariates.
 - [x] Retained only Table 1 and one consolidated Figure 1; no supplementary tables or figures are included.
 - [x] Added reproducible scripts, registers, metadata and controlled cell manifests to the R4 code branch.
 
-We are grateful for the reviewer’s criticism. We apologize again that the earlier revision did not make the central question sufficiently clear or test the breadth of the observation. The revised Letter is shorter in language, broader in quantitative evidence and more cautious in interpretation.
+We are grateful for the reviewer’s criticism. The revised Letter makes the central question direct, broadens the quantitative evidence across cell types and keeps the interpretation aligned with the study design.
 
 Sincerely,  
 The authors

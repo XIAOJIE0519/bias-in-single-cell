@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "audit_date": "2026-09-07",
+  "audit_date": "2026-09-12",
   "outcome": "WARN_NO_NUMERICAL_MISMATCH",
   "review_independence": "same-family",
   "acceptance_status": "provisional-ready-with-disclosed-limitations",
@@ -38,10 +38,10 @@
     "historical_end_to_end_reproducibility": "DISCLOSED_LIMITATION"
   },
   "declared_inputs": [
-    {"path": "Manuscript_R4.md", "sha256": "AAD25FE4F7FDBD3406686803EAEE57A488196ABC15BBE5529855B4BC03E1AD5B"},
-    {"path": "Manuscript_R4.docx", "sha256": "9186B66E6926BCC6A11DB76DC6749D236FFB245765EA4C319F521FD434E195AF"},
-    {"path": "Manuscript_R4.pdf", "sha256": "A31BFFFA95ABC22F2BB6F59C02F1776B0CAA13509EC9EE539FB573C338646B67"},
-    {"path": "Response_to_Reviewers_R4.md", "sha256": "7DFF128BDF68F4F8B6F6A401EEF124B3ED3F2872EB38AD592B3074D0BB53CAA9"},
+    {"path": "Manuscript_R4.md", "sha256": "FC91B5EB88445F5BCBFA9DB7CA5449B7F4AB40185F8E7440E0DF7F2CE78DDD3A"},
+    {"path": "Manuscript_R4.docx", "sha256": "0A5A5E2CC196C9548D13C5FBAC7AB634EBA4A134EF093A835028837694FC862E"},
+    {"path": "Manuscript_R4.pdf", "sha256": "CC71FBB8F64A97F0AE59C3FB36800203AB28F891330E9DA98E986D18F08688CB"},
+    {"path": "Response_to_Reviewers_R4.md", "sha256": "11D4F9D70EF0FC8674C8486FBF7EB6651D5299EF4146BA874544A1AEA3C0955C"},
     {"path": "figures/Figure1_R4.pdf", "sha256": "35DB9F1EE4FA8A7208BD89B8E30E88D6E808BD98D73BDD1FC2756886463A7B1C"},
     {"path": "analysis/dataset_summary_v4.csv", "sha256": "F547364D802316F18212A39CBF4044D2DD6E418F0FD441C113E0802E158AA385"},
     {"path": "analysis/global_integration_metrics_v4.csv", "sha256": "92387D255C70ABACBCD353DB906E83AEA5A7F058BDF988526EC240161D5A411A"},
