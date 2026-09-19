@@ -1,0 +1,8 @@
+variable,present_in_processed_object,used_in_reported_de_comparison,note
+dataset_id,yes,yes,study-group comparison
+sample_id,yes,aggregation_unit,sample-level pseudobulk identifier
+age,no,no,not retained in processed object
+sex,no,no,not retained in processed object
+smoking_status,no,no,not retained in processed object
+tissue_region,no,no,not retained in processed object
+chemistry,no,no,not retained in processed object

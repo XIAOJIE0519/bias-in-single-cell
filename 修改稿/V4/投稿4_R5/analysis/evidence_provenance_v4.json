@@ -1,0 +1,10 @@
+{
+  "controlled_donor_tables": {
+    "source_file": "F:\\1a-sc入院率偏倚\\修改稿\\R1\\投稿1\\Supplementary Materials.xlsx",
+    "source_sha256": "CAE3CB0020E11FF70D5C04044BDD344E679BC5C7F7B18CE7906F6155C37AB013",
+    "state_sheet": "Table S6 state",
+    "de_sheet": "Table S7 DE",
+    "integration_sheet": "Table S4 integration",
+    "extraction_note": "Values copied without recomputation for the V4 claim audit and Figure 1 source register. These files are analysis evidence, not supplementary submission files."
+  }
+}

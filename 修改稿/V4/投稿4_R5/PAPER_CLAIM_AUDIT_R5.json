@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "audit_date": "2026-09-19",
+  "outcome": "WARN_NO_NUMERICAL_MISMATCH",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional-ready-with-disclosed-limitations",
+  "unresolved_blockers": [],
+  "counts": {
+    "numerical_mismatch": 0,
+    "scope_overclaim": 0,
+    "critical_or_major_blocker": 0
+  },
+  "disclosed_limitations": [
+    "The archived five-study global latent matrices are unavailable, so the historical global calculation cannot be reconstructed end to end.",
+    "The aggregate sample-level state and differential-expression registers were carried forward from an earlier analysis extraction and were not reconstructed from raw counts in this R5 package."
+  ],
+  "reviewer_trace": [
+    {
+      "agent_id": "01a07a36-39b0-7ba3-88d8-86c422415cd4",
+      "result": "WARN",
+      "role": "fresh zero-context numerical and claim audit before final disclosure fixes"
+    },
+    {
+      "agent_id": null,
+      "result": "completed locally",
+      "role": "post-audit source, DOCX, PDF and figure recheck"
+    },
+    {
+      "agent_id": null,
+      "result": "completed locally",
+      "role": "R5 text-only revision, provenance and rendered-package recheck"
+    }
+  ],
+  "checks": {
+    "numerical_fidelity": "PASS",
+    "scope_separation": "PASS",
+    "inference_unit": "PASS",
+    "causal_language": "PASS",
+    "provenance_disclosure": "PASS",
+    "separate_scvi_fit_disclosure": "PASS",
+    "current_manifest_path_and_hash": "PASS",
+    "figure_visual_qa": "PASS",
+    "historical_end_to_end_reproducibility": "DISCLOSED_LIMITATION"
+  },
+  "declared_inputs": [
+    {"path": "Manuscript_R5.md", "sha256": "0BA69B71F3C46EE1065215B588B541F6E4C6593655B6FBF86BF75012A3E41A0B"},
+    {"path": "Manuscript_R5.docx", "sha256": "02551A1BD65D5F2B652A1E2C3643B7656A52C21F419B6242D03ACC0382DEADAF"},
+    {"path": "Manuscript_R5.pdf", "sha256": "7509102F46FA213F343688A2C202D383D6A8618A00DBD89C723A952EBECCEEC7"},
+    {"path": "Response_to_Reviewers_R5.md", "sha256": "0A6BD8B683F999E02F09806B52EF4E001763781D5CA2C5E3403CD243381EC194"},
+    {"path": "figures/Figure1_R5.pdf", "sha256": "35DB9F1EE4FA8A7208BD89B8E30E88D6E808BD98D73BDD1FC2756886463A7B1C"},
+    {"path": "analysis/dataset_summary_v4.csv", "sha256": "F547364D802316F18212A39CBF4044D2DD6E418F0FD441C113E0802E158AA385"},
+    {"path": "analysis/global_integration_metrics_v4.csv", "sha256": "92387D255C70ABACBCD353DB906E83AEA5A7F058BDF988526EC240161D5A411A"},
+    {"path": "analysis/controlled_donor_state_v4.csv", "sha256": "07E9357B2A6B05AEA1F05AA17DFDC0AC2FF501E867E177E32874F817BB693D8D"},
+    {"path": "analysis/controlled_donor_de_v4.csv", "sha256": "E1169BBE753281651E08A1C61885326882589095EA4E9D7A7A5E5407034E26F1"},
+    {"path": "analysis/covariate_availability_v4.csv", "sha256": "9BB998300E5824CD1FE596F3F0E234573A66596ED1BD5EDC05F890B77C83D480"},
+    {"path": "analysis/multicelltype_within_type_summary_R4.csv", "sha256": "BC1BB58B12AC1C3C9CE37332F3D9A00044CDA5A4825FFD3FFF72D882C3D55ED3"},
+    {"path": "analysis/multicelltype_within_type_resolution_R4.csv", "sha256": "E58B07C39C8B3271CFCD32A01784E63630B95F89E6916F5B24C91D49F933E17E"},
+    {"path": "analysis/multicelltype_effect_size_matrix_R4.csv", "sha256": "36F6484268F82EAAF060751B53CC5E32683DAA8A37D918A3C5042EA09780651A"},
+    {"path": "analysis/multicelltype_cell_counts_R4.csv", "sha256": "6E2201EF8888472BC1444F91156149F2D03524F6422707F1D8D236A1B8C6868E"},
+    {"path": "analysis/multicelltype_within_type_metadata_R4.json", "sha256": "70042188C3FABE83AF0F2676149E972A0C57DEAFB44AD9D4389CA0DD8CEC0BCA"},
+    {"path": "analysis/scvi_within_celltype_summary.csv", "sha256": "8288A1885721965F26C9A5293C6F650CA0427E1228FE29180DB0245554BC09BE"},
+    {"path": "analysis/scvi_within_celltype_resolution_sensitivity.csv", "sha256": "309C350C15F325768180004C8A86CB5F25CEDC66AD85A6119F600E298156A9D5"},
+    {"path": "analysis/scvi_within_celltype_metadata.json", "sha256": "C568CD89B5977D4707C1B3B6F7F4A88AB413751B7A77092F010CB2449CFFFDCC"},
+    {"path": "analysis/evidence_provenance_v4.json", "sha256": "F4B7896F2E341D2748ABA0D87B21922E0838381D49F3839435F3C77336B01B81"},
+    {"path": "analysis/global_metric_manifest_metadata_v4.json", "sha256": "E2039F18572D006FDDD7E81D4017AAD2CA0073FA86145821BF726368566F792D"}
+  ]
+}
