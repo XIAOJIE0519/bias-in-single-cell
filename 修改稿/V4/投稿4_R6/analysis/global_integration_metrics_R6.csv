@@ -1,0 +1,3 @@
+method,batch_ASW,iLISI,n_cells,n_studies,source
+Unintegrated PCA,0.03710899502038956,1.000000000000001,30000,5,recomputed from the full five-study AnnData object using the retained cell register
+Harmony,-0.027165478095412254,2.1275817705798215,30000,5,recomputed from the full five-study AnnData object using the retained cell register

@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.0",
+  "audit_date": "2026-09-27",
+  "review_scope": "same-agent numerical, workflow, manuscript, figure, and rendered-package consistency check",
+  "review_independence": "not independent; no external reviewer or subagent audit was performed",
+  "outcome": "PASS_WITH_DISCLOSED_LIMITATIONS",
+  "submission_status": "draft ready for author confirmation; no editorial outcome predicted",
+  "analysis_checks": {
+    "source_object_shape": [120287, 30929],
+    "source_samples": 28,
+    "source_studies": 5,
+    "harmony_representation_scope": "full five-study object; same two studies extracted afterward",
+    "scvi_representation_shape": [120287, 10],
+    "scvi_unique_ordered_cell_ids": 120287,
+    "scvi_fit_scope": "one fit to all five studies before extraction of GSE173896 and GSE227691",
+    "two_study_extraction_cells": 40482,
+    "two_study_extraction_samples": 10,
+    "selected_cell_types": 10,
+    "selected_cell_type_cells": 30433,
+    "global_metric_register_cells": 30000,
+    "global_metric_values": {
+      "Unintegrated PCA": {"batch_ASW": 0.0371089950, "iLISI": 1.0},
+      "Harmony": {"batch_ASW": -0.0271654781, "iLISI": 2.1275817706}
+    },
+    "local_cramers_v": {
+      "Harmony": {"median": 0.4020092657, "range": [0.0474285530, 0.6051684866]},
+      "scVI": {"median": 0.6226150765, "range": [0.0587989977, 0.8311285504]}
+    },
+    "alveolar_macrophage_example": {
+      "cells": 1346,
+      "samples": 10,
+      "Harmony_cramers_v": 0.4204046643,
+      "scVI_cramers_v": 0.7548546829
+    },
+    "sample_level_state_and_DE": {
+      "values": {"eta_squared": 0.966, "kruskal_wallis_p": 0.0105, "genes_passing_thresholds": 472, "genes_tested": 8056},
+      "recomputed_in_R6": false,
+      "role": "supporting, carried-forward registers; provenance disclosed"
+    }
+  },
+  "package_checks": {
+    "clean_manuscript_pages": 7,
+    "highlighted_manuscript_pages": 7,
+    "response_pages": 3,
+    "cover_letter_pages": 1,
+    "combined_correspondence_pages": 4,
+    "manuscript_tables": 1,
+    "manuscript_figures": 1,
+    "supplementary_publication_files": 0,
+    "clean_docx_tracked_changes": 0,
+    "clean_docx_comments": 0,
+    "highlighted_docx_red_revision_runs": 547,
+    "figure_caption_same_page_as_figure": true,
+    "table_rows_split_across_pages": false,
+    "point_by_point_response_groups": 10
+  },
+  "author_confirmation_items": [
+    "Confirm the carried-forward sample-level state and differential-expression registers against their source before submission.",
+    "Review and approve the corrected full-data scVI results and final submission files."
+  ],
+  "disclosed_limitations": [
+    "The processed input AnnData object is approximately 34 GB and is not duplicated in the GitHub package; public GEO accessions are listed in the manuscript.",
+    "The sample-level state and differential-expression results were carried forward and not recalculated in R6.",
+    "Cramer's V is descriptive and does not provide sample-level inference or identify the cause of study association."
+  ],
+  "sha256": {
+    "Manuscript_R6.md": "98FAB0345D676BFC015F13E16A0D11010767BC820333CF6F7BAA253A2910D937",
+    "Manuscript_R6.docx": "7DF878BB14245654CC5218BA1FF0759A1C4E48324600B56ABC87BE6B22A7EFCC",
+    "Manuscript_R6.pdf": "273BDD5CEFFD91F105642F11E2B2EBF6F025E1A356458817D329F7831E984690",
+    "Manuscript_R6_highlighted.docx": "C11BA1877C1A435FC7E56C5FD113267BF01D6C47B362188D9B43B63E5AB388B4",
+    "Manuscript_R6_highlighted.pdf": "B54F3348D39F2FC6A09AB3917BF1B43CBF26884434FBAB84DBA07EBF980DB947",
+    "Response_to_Reviewers_R6.md": "AE5EE46468CCC3539E4F49FA9143A20D01AADC5BD4A5FF8E182C81D04D16D69D",
+    "Response_to_Reviewers_R6.docx": "28FA35F8944A7498FA51E8CE7623980E4AE7C0AC5C6D5B0F5A9A9D48A7872104",
+    "Response_to_Reviewers_R6.pdf": "A1E213CB7451D639E5A88F83C538C2CB6312E402B1E9226A84F43CE4DCA1EF56",
+    "cover_letter_R6.md": "C6F8998B939F65A5C82F340C00130A99F6CAF7654618C6E29437F84C499F384F",
+    "cover_letter_R6.docx": "1A2C9C8FD8D362BADD73BAE96C43B965E3DC5DC4F4B1B641571524409807C3F5",
+    "cover_letter_R6.pdf": "237897E5BDD440181E1E36EFD10EA3A9249501EBFB7E27DC905C96FF5E729E66",
+    "Response_and_Cover_Letter_R6.docx": "98082A842C8D9EB7B786439C6F79DC2B441D2C2C46E0F5D9A8B41F21E9FD26F2",
+    "Response_and_Cover_Letter_R6.pdf": "DD32E1753B651D969333E3B6BE8C05493F04CFAA91A47F12FCF14BFDD09C3659",
+    "figures/Figure1_R6.pdf": "F81DAC7A97FA95BFC056192EEE5F480A2E681650BCBCEF6BC0E81597DD63D56F",
+    "figures/Figure1_R6.svg": "B31FAC7C0BEC6E541559D403F57D682FEB88945473E17F3CD7C6D8378465142D",
+    "analysis/run_multicelltype_within_type_R6.py": "5AB79E10547034D5DAD769CDF5DDDBED0ABEB9CD4C233783A9398ADBD24DB1AE",
+    "analysis/global_integration_metrics_R6.csv": "756C79BF27BA8EC6C29947E3018B4BBEED8E6259B4A8DB4063E10378E7B6CA2C",
+    "analysis/multicelltype_within_type_summary_R6.csv": "35FDD11BA4DC90D30F9917DA1A1246900D9208423CEF11FCC47431E6EDF77769",
+    "analysis/multicelltype_within_type_metadata_R6.json": "C6045C3175687AECA91A90DFEE1CD889B435F890DD5A725DDF4190D67899C63A",
+    "analysis/scvi_five_study_latent_R6.npz": "EB4FC1C34EF9151DAEBB49BD5E0D9B9C85AF1305969C093E870F91DA8E37BC61"
+  }
+}

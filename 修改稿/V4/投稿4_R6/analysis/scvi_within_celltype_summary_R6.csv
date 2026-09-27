@@ -1,0 +1,3 @@
+n_cells,n_samples,n_studies,n_clusters,chi2,dof,p_value,log10_p,cramers_v,max_cluster_study_fraction,method,representation,resolution
+1346,10,2,7,237.89215006775459,6,1.5825164784296502e-48,-47.80065175906491,0.42040466431042756,1.0,Harmony,Harmony,0.6
+1346,10,2,9,766.9583272018368,8,2.7138842953948767e-160,-159.56640867213048,0.7548546828858965,1.0,scVI,scVI,0.6

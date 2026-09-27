@@ -1,0 +1,136 @@
+{
+  "source_h5ad": "F:\\1a-sc入院率偏倚\\results\\processed_data\\adata_annotated.h5ad",
+  "source_shape": [
+    120287,
+    30929
+  ],
+  "source_studies": [
+    "GSE132771",
+    "GSE159354",
+    "GSE171524",
+    "GSE173896",
+    "GSE227691"
+  ],
+  "source_study_counts": {
+    "GSE132771": 34383,
+    "GSE159354": 13289,
+    "GSE171524": 32133,
+    "GSE173896": 25061,
+    "GSE227691": 15421
+  },
+  "source_n_samples": 28,
+  "integration_scope": "all five studies; scVI fitted before extracting the two local-analysis studies",
+  "local_analysis_studies": [
+    "GSE173896",
+    "GSE227691"
+  ],
+  "local_analysis_n_cells": 40482,
+  "local_analysis_n_samples": 10,
+  "cell_id_order_guard": "source-order checked for the full latent and controlled extraction",
+  "hvg_source": "adata.var['highly_variable'] from the processed five-study object",
+  "n_hvg": 2000,
+  "selected_celltypes": [
+    "Alveolar macrophages",
+    "M2 macrophages",
+    "Natural killer cells",
+    "CD4-positive, alpha-beta T cells",
+    "Classical monocytes",
+    "Alveolar type II cells",
+    "Alveolar type I cells",
+    "Ciliated cells",
+    "Fibroblasts",
+    "Endothelial cells"
+  ],
+  "selection_rule": "pre-specified populations with at least 300 cells and 7 samples in the two-study extraction",
+  "n_neighbors": 15,
+  "metric": "euclidean",
+  "leiden_flavor": "igraph",
+  "leiden_n_iterations": 2,
+  "primary_resolution": 0.6,
+  "sensitivity_resolutions": [
+    0.3,
+    0.6,
+    1.0
+  ],
+  "study_column": "dataset_id",
+  "sample_column": "sample_id",
+  "celltype_column": "celltype",
+  "training_seconds": 637.7156879901886,
+  "training": {
+    "model": "scvi.model.SCVI",
+    "n_latent": 10,
+    "n_layers": 2,
+    "gene_likelihood": "nb",
+    "layer": "counts",
+    "batch_key": "dataset_id",
+    "max_epochs": 100,
+    "train_size": 0.9,
+    "batch_size": 512,
+    "early_stopping": true,
+    "early_stopping_patience": 20,
+    "accelerator": "cpu",
+    "seed": 0
+  },
+  "scvi_training_seconds": 639.0216455459595,
+  "result_summary": {
+    "Harmony": {
+      "n_celltypes": 10,
+      "median_cramers_v": 0.4020092656519393,
+      "range_cramers_v": [
+        0.04742855296604056,
+        0.6051684866432417
+      ]
+    },
+    "scVI": {
+      "n_celltypes": 10,
+      "median_cramers_v": 0.6226150765065442,
+      "range_cramers_v": [
+        0.058798997689915214,
+        0.8311285504168816
+      ]
+    }
+  },
+  "AM_example": {
+    "n_cells": 1346,
+    "n_samples": 10,
+    "method_summary": [
+      {
+        "n_cells": 1346,
+        "n_samples": 10,
+        "n_studies": 2,
+        "n_clusters": 7,
+        "chi2": 237.89215006775459,
+        "dof": 6,
+        "p_value": 1.5825164784296502e-48,
+        "log10_p": -47.80065175906491,
+        "cramers_v": 0.42040466431042756,
+        "max_cluster_study_fraction": 1.0,
+        "method": "Harmony",
+        "representation": "Harmony",
+        "resolution": 0.6
+      },
+      {
+        "n_cells": 1346,
+        "n_samples": 10,
+        "n_studies": 2,
+        "n_clusters": 9,
+        "chi2": 766.9583272018368,
+        "dof": 8,
+        "p_value": 2.7138842953948767e-160,
+        "log10_p": -159.56640867213048,
+        "cramers_v": 0.7548546828858965,
+        "max_cluster_study_fraction": 1.0,
+        "method": "scVI",
+        "representation": "scVI",
+        "resolution": 0.6
+      }
+    ]
+  },
+  "software": {
+    "python": "3.13.1",
+    "anndata": "0.12.10",
+    "scanpy": "1.12",
+    "scvi-tools": "1.5.0.post1"
+  },
+  "total_seconds": 727.7465033531189
+}

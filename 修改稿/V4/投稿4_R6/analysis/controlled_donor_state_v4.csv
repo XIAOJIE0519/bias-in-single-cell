@@ -1,0 +1,19 @@
+celltype,n_pseudobulk_samples,n_genes,pc1_study_eta_squared,kruskal_h_pc1,kruskal_p_pc1,note
+Activated T cells,10,30929,0.009964,2.909091,0.088082,controlled subset; donor/sample is statistical unit
+Alveolar macrophages,10,30929,0.9663294221676372,6.545455,0.0105152459358589,controlled subset; donor/sample is statistical unit
+Alveolar type I cells,10,30929,0.740020,6.545455,0.010515,controlled subset; donor/sample is statistical unit
+Alveolar type II cells,10,30929,0.603559,6.545455,0.010515,controlled subset; donor/sample is statistical unit
+Basophils,8,30929,0.998232,4.000000,0.045500,controlled subset; donor/sample is statistical unit
+CD4+ memory T cells,10,30929,0.916565,6.545455,0.010515,controlled subset; donor/sample is statistical unit
+CD8+ effector T cells,10,30929,0.951837,6.545455,0.010515,controlled subset; donor/sample is statistical unit
+Ciliated cells,9,30929,0.333501,3.840000,0.050044,controlled subset; donor/sample is statistical unit
+Classical monocytes,9,30929,0.033546,0.000000,1.000000,controlled subset; donor/sample is statistical unit
+Club cells,10,30929,0.308999,2.909091,0.088082,controlled subset; donor/sample is statistical unit
+Endothelial tip cells,10,30929,0.045777,2.227273,0.135593,controlled subset; donor/sample is statistical unit
+Mast cells,5,30929,0.153843,0.333333,0.563703,controlled subset; donor/sample is statistical unit
+Myofibroblasts,9,30929,0.746500,5.400000,0.020137,controlled subset; donor/sample is statistical unit
+Neutrophils,8,30929,0.947994,4.000000,0.045500,controlled subset; donor/sample is statistical unit
+Non-classical monocytes,10,30929,0.862178,6.545455,0.010515,controlled subset; donor/sample is statistical unit
+Pericytes,7,30929,0.998802,2.250000,0.133614,controlled subset; donor/sample is statistical unit
+Plasma cells,10,30929,0.032656,2.909091,0.088082,controlled subset; donor/sample is statistical unit
+Vascular endothelial cells,10,30929,0.765823,6.545455,0.010515,controlled subset; donor/sample is statistical unit
